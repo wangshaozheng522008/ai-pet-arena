@@ -417,6 +417,37 @@
       font-weight: 600;
       backdrop-filter: blur(10px);
     }
+    .play-btn {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.9rem 2rem;
+      background: white;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 1.1rem;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .play-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+    }
+    .hero-play {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.85rem 1.8rem;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%);
+      color: white;
+      font-weight: 700;
+      font-size: 1.05rem;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 6px 24px rgba(232, 93, 78, 0.35);
+      transition: transform 0.2s;
+    }
+    .hero-play:hover { transform: translateY(-2px); }
 
     /* === Footer === */
     footer {
@@ -465,6 +496,7 @@
           <span class="tag">🏷️ 生活娱乐赛道</span>
           <h1>AI 灵宠竞技场</h1>
           <p class="subtitle">AI 驱动的怀旧养成轻竞技电子宠物<br>让碎片化时间充满乐趣与陪伴</p>
+          <a href="index.html" class="hero-play">🎮 立即试玩</a>
           <div class="highlight-stats">
             <div class="stat-item">
               <span class="number">3-5</span>
@@ -732,6 +764,8 @@
       <h2>让 AI 灵宠成为你的专属伙伴</h2>
       <p>在碎片化的时间里，收获一份有温度的陪伴与竞技的乐趣。怀旧不复古，创新有情怀。</p>
       <span class="tagline">🎮 随开随玩 · 零负担 · 有陪伴</span>
+      <br>
+      <a href="index.html" class="play-btn">开始游戏 →</a>
     </div>
 
     <!-- Footer -->
